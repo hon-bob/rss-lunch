@@ -5,55 +5,53 @@
     <link>https://hon-bob.github.io/rss-lunch/rss.xml</link>
     <description>Denní menu vybraných restaurací</description>
     <language>cs-CZ</language>
-    <lastBuildDate>Fri, 27 Nov 2026 18:40:04 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:10:09 +0100</lastBuildDate>
     <ttl>60</ttl>
     <item>
-      <title>Slatina Bistro | Pátek 27.11.2026</title>
+      <title>Slatina Bistro | Pondělí 30.11.2026</title>
       <link>https://www.slatinabistro.cz/</link>
-      <guid isPermaLink="false">ae390c4bd0f4e84c5b0bff447d0228f924692c5ab3b4e3eb666e09243fd888c2</guid>
-      <pubDate>Fri, 27 Nov 2026 18:40:04 +0100</pubDate>
+      <guid isPermaLink="false">a03491b53684daa20277d2e48f341285b2d5f346f49a7fa1edd4a67a612fcc47</guid>
+      <pubDate>Mon, 30 Nov 2026 20:10:09 +0100</pubDate>
       <description>&lt;h2&gt;🍽️ Slatina Bistro&lt;/h2&gt;
-&lt;p&gt;Pátek 27.11.2026&lt;/p&gt;
+&lt;p&gt;Pondělí 30.11.2026&lt;/p&gt;
 &lt;h3&gt;🍲 Polévky&lt;/h3&gt;
-&lt;p&gt;Thajská drůbeží s kokosovým mlékem (9), 35 Kč&lt;/p&gt;
-&lt;p&gt;Houbová s bramborem a zeleninou (9), 35 Kč&lt;/p&gt;
+&lt;p&gt;Kapustnica s klobásou (9), 35 Kč&lt;/p&gt;
+&lt;p&gt;Krém z červené čočky s bylinkami (9), 35 Kč&lt;/p&gt;
 &lt;h3&gt;🍽️ Denní menu&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; Smažené kuřecí paličky v tymiánové strouhance, smetanové brambory s jarní cibulkou (1,3,7), 148 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Vepřová kotleta v Jerk marinádě, jasmínová rýže s fazolemi (1,6), 148 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; Linguine s pestem ze sušených rajčat s trhanou mozzarelou (1,3,7,8), 145 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;4.&lt;/strong&gt; Hrachová kaše s restovanou cibulkou, uzeným tofu a bylinkovou foccaciou (1,6), 145 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;5.&lt;/strong&gt; Těstovinový salát se zeleninou, jogurtovým dipem a hermelínem (1,3,7), 156 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;6.&lt;/strong&gt; Hovězí burito s chedarem, kukuřicí a jalapeňo, salátek, zakysaná smetana (1,7,10,12), 156 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;7.&lt;/strong&gt; Italská porchetta, pečené brambory, demi glace omáčka, jablečné chuteny s křenem (12), 199 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;8.&lt;/strong&gt; Sous vide kuřecí steak marinovaný v podmáslí, fazolové lusky s česnekem a slaninu, americké brambory (7), 195 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;9.&lt;/strong&gt; Domácí špagety v parmazánovém bochníku s omáčkou dle výběru (1,3,7) -Carbonara (3,7) Rajčatová omáčka s ragů ze salsicie (9,12) Hřibová omáčka s liškami (7), 175 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;10.&lt;/strong&gt; Caesar salát s kuřecím masem, slaninou a krutónem (1,3,4,7,10,12), 165 Kč&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; Kuřecí plátek v pikantním těstíčku, mačkané brambory, bylinkový dip (1,3,7), 148 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Vepřový stroganoff, jasmínová rýže (7,10,12), 145 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; Špagety Putanesca (olivy, kapary, ančovičky, bazalka), pecorino (1,3,4,7), 148 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;4.&lt;/strong&gt; Vlažný bulgurový salát s pečenou zeleninou, grilované halloumi, salátek (1,7,9,10,12), 145 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;5.&lt;/strong&gt; Listové salátky s prosciuttem, mozzarelou, olivami a pečenými rajčaty, vinaigrette (7,10,12), 156 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;6.&lt;/strong&gt; Pita chleba s vepřovým gyrosem, zeleninou, feta sýrem a tzatziky, salátek (1,7,10,12), 156 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;7.&lt;/strong&gt; Kuřecí Tikka Masala, pikantní salátek, pita chléb, kokosová rýže (1,10,12), 195 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;8.&lt;/strong&gt; Špalíky z vepřové panenky sous vide, slaninová omáčka, crispers (7,10), 195 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;9.&lt;/strong&gt; Domácí špagety v parmazánovém bochníku s omáčkou dle výběru (1,3,7) - Čedarová s kuřecím masem (7) Boloňská omáčka (9,12) Pesto ze sušených rajčat s nočkem olivové tapenády (7,8), 179 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;10.&lt;/strong&gt; Salát z rýžových nudlí s arašídy, zeleninou a sezamovou zálivkou, marinované TOFU nebo KUŘECÍ maso (1,5,6,11), 165 Kč&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Táckárna | Pátek 27.11.2026</title>
+      <title>Táckárna | Pondělí 30.11.2026</title>
       <link>https://turanka.tackarna.cz/denni-menu/</link>
-      <guid isPermaLink="false">9808b5d41202a4818ba2e46e63197296dd25bdb33f38c838b3692658e6ac730e</guid>
-      <pubDate>Fri, 27 Nov 2026 18:40:04 +0100</pubDate>
+      <guid isPermaLink="false">1a4ba720b3178faae51e4d93b92728a71f09ca0ec07d77732e62d78bb80b83a0</guid>
+      <pubDate>Mon, 30 Nov 2026 20:10:09 +0100</pubDate>
       <description>&lt;h2&gt;🍽️ Táckárna&lt;/h2&gt;
-&lt;p&gt;Pátek 27.11.2026&lt;/p&gt;
+&lt;p&gt;Pondělí 30.11.2026&lt;/p&gt;
 &lt;h3&gt;🍲 Polévky&lt;/h3&gt;
-&lt;p&gt;Uzený vývar s kroupami, 42 Kč&lt;/p&gt;
+&lt;p&gt;Frankfurtská polévka s párkem, 42 Kč&lt;/p&gt;
 &lt;h3&gt;🍽️ Denní menu&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; BALANCED: Krůtí karbanátek pečené brambory s paprikou, zelný salát., 164 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Bramborové šulánky mák, povidla, cukr, máslo, 144 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; Řízečky z vepřové panenky v cereální strouhance, šťouchané brambory se špekem, 179 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; BALANCED: Celerový steak caponata, lyonské brambory., 144 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Bramborák s trhaným vepřovým masem nakládaná cibule, zakysaná smetana s koprem, strouhaný sýr, 154 Kč&lt;/p&gt;
 &lt;h3&gt;📅 Týdenní menu&lt;/h3&gt;
 &lt;h4&gt;🍲 Polévky&lt;/h4&gt;
-&lt;p&gt;Dršťková polévka, 42 Kč&lt;/p&gt;
+&lt;p&gt;Kulajda s vejcem a lesními hřiby, 42 Kč&lt;/p&gt;
 &lt;h4&gt;🍽️ Nabídka na celý týden&lt;/h4&gt;
-&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; Mac&amp;amp;cheese s trhaným krůtím masem, cibulový bread crumble, výhonky, 189 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Miso butter udon nudle s vepřovým masem, bylinky, 179 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; Smažený kozí sýr listové saláty, cherry rajčata, medovo hořčičný dresink, vlašské ořechy, bylinková bageta, 259 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;4.&lt;/strong&gt; Smoked Rib Eye steak s lanýžovým máslem, Demi Glace, bramborový gratin s pečeným česnekem, 299 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;5.&lt;/strong&gt; Mac&amp;amp;Cheese cibulový bread crumble, výhonky, 155 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;6.&lt;/strong&gt; Miso Salmon Poke sushi rýže, losos glazovaný v miso marinádě, nakládané červené zelí, edamame, wakame, růžový zázvor, okurkovo-mrkvový salát s černým sezamem, Nori řasa, sezam, výhonky, limetová zálivka, 269 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;7.&lt;/strong&gt; Bibimbap Vepřové Poke sushi rýže, vepřové maso, vejce, mungo klíčky, okurkovo-mrkvový salát s černým sezamem, kimchi, arašídy, výhonky, Gochujang mayo, 189 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;8.&lt;/strong&gt; Enchilada Bowl limetková rýže tří barev, batátové kostičky, černé fazole, rajčatový salát s koriandrem, máslová kukuřice, nakládaná červená cibule, spicy tortilla chips, guacamole, zakysaná smetana, výhonky, 159 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; Hot dog s pomalu pečeným vepřovým žebrem zelný salát, sterilovaný okurek, sýr Čedar, smažená cibulka, hot honey rancher sauce, hranolky, 199 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Pad Thai thajské rýžové nudle s kuřecím masem, zeleninou, bylinky, 209 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; Penne s pestem z dýňových semínek pečená dýně, sýr Ricotta. Příplatek za kuřecí maso +30 Kč, 149 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;4.&lt;/strong&gt; Trhaný losos na míchaném listovém salátu grapefruit, granátové jablko, avokádový dresink, celozrnná bulka, 229 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;5.&lt;/strong&gt; Miso Salmon Poke sushi rýže, losos glazovaný v miso marinádě, nakládané červené zelí, edamame, wakame, růžový zázvor, okurkovo-mrkvový salát s černým sezamem, Nori řasa, sezam, výhonky, limetová zálivka, 269 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;6.&lt;/strong&gt; Bibimbap Vepřové Poke sushi rýže, vepřové maso, vejce, mungo klíčky, okurkovo-mrkvový salát s černým sezamem, kimchi, arašídy, výhonky, Gochujang mayo, 189 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;7.&lt;/strong&gt; Enchilada Bowl limetková rýže tří barev, batátové kostičky, černé fazole, rajčatový salát s koriandrem, máslová kukuřice, nakládaná červená cibule, spicy tortilla chips, guacamole, zakysaná smetana, výhonky, 159 Kč&lt;/p&gt;
 &lt;h3&gt;🍕 Pizza&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; Prosciutto Cotto sugo, šunka Prosciutto Cotto, sýr Mozzarella, cherry rajče, bazalka, 219 Kč&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Quattro Formaggi smetana, sýr Gorgonzola, sýr Parmazán, sýr uzená Scamorza, sýr Mozzarella, bazalka, 229 Kč&lt;/p&gt;
@@ -62,37 +60,36 @@
 &lt;p&gt;&lt;strong&gt;5.&lt;/strong&gt; Margherita con peperoncini sugo, sýr Mozzarella, feferonky, čerstvá bazalka, 199 Kč&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Jomsom | Pátek 27.11.2026</title>
+      <title>Jomsom | Pondělí 30.11.2026</title>
       <link>https://www.jomsom.cz/polednimenu/</link>
-      <guid isPermaLink="false">b774df213cab02fa2f6645eb7be83f0e71797da01711c8a2a414709ec42486b7</guid>
-      <pubDate>Fri, 27 Nov 2026 18:40:04 +0100</pubDate>
+      <guid isPermaLink="false">47550e8c728b1ea8e8f9e6a391baf82db30178a8f13a5bc9c74c11800d488943</guid>
+      <pubDate>Mon, 30 Nov 2026 20:10:09 +0100</pubDate>
       <description>&lt;h2&gt;🍽️ Jomsom&lt;/h2&gt;
-&lt;p&gt;Pátek 27.11.2026&lt;/p&gt;
+&lt;p&gt;Pondělí 30.11.2026&lt;/p&gt;
 &lt;h3&gt;🍲 Polévky&lt;/h3&gt;
-&lt;p&gt;CHICKEN SOUP: INDICKÁ KUŘECÍ POLÉVKA, 21 Kč&lt;/p&gt;
+&lt;p&gt;BEAN SOUP: INDICKÁ FAZOLOVÁ POLÉVKA, 21 Kč&lt;/p&gt;
 &lt;h3&gt;🍽️ Denní menu&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; CHICKEN CURRY (150 g): KUŘECÍ KOUSKY S KARI OMÁČKOU, 135 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; CHICKEN MASALA (150g): KUŘECÍ KOUSKY S TRADIČNÍ PIKANTNÍ OMÁČKOU, 135 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; VEGETABLE BADAM (150 g): ZELENINOVÁ SMĚS S JEMNOU MANDLOVOU OMÁČKOU, 135 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; CHICKEN BADAM (150 g): KUŘECÍ KOUSKY S JEMNOU MANDLOVOU OMÁČKOU, 135 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; CHICKEN MADRAS (150 g): KUŘECÍ KOUSKY S OSTROU OMÁČKOU MADRAS, 135 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; VEGETABLE CURRY (150 g): ZELENINOVÁ SMĚS S KARI OMÁČKOU, 135 Kč&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;4.&lt;/strong&gt; MIX THALI (200 g): KOMBINACE JÍDEL Č. 1, 2 A 3 SERVÍROVANÁ NA DĚLENÉM TALÍŘI, 155 Kč&lt;/p&gt;</description>
     </item>
     <item>
-      <title>MOC BBQ House | Pátek 27.11.2026</title>
+      <title>MOC BBQ House | Pondělí 30.11.2026</title>
       <link>https://mocbbqhouse.cz/obedove-menu/</link>
-      <guid isPermaLink="false">8d50f10d05a68b9699226f43959360b454dc873d58683c87b736ce7f1f3876c6</guid>
-      <pubDate>Fri, 27 Nov 2026 18:40:04 +0100</pubDate>
+      <guid isPermaLink="false">58c9703e7fe26b24d745e0e31cf5da254bc3e1fc37214ae9ec54e13d9b04a008</guid>
+      <pubDate>Mon, 30 Nov 2026 20:10:09 +0100</pubDate>
       <description>&lt;h2&gt;🍽️ MOC BBQ House&lt;/h2&gt;
-&lt;p&gt;Pátek 27.11.2026&lt;/p&gt;
+&lt;p&gt;Pondělí 30.11.2026&lt;/p&gt;
 &lt;h3&gt;🍲 Polévky&lt;/h3&gt;
-&lt;p&gt;Súp gà chua cay, pikantní kuřecí polévka, 55 Kč&lt;/p&gt;
+&lt;p&gt;Súp Kimchi, kimchi polévka, 55 Kč&lt;/p&gt;
 &lt;h3&gt;🍽️ Denní menu&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; Gà xào sả ớt, restované kuřecí maso, zelenina, citronová tráva a chilli s rýží nebo rýžovými nudlemi, 189 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Gà chiên sốt cà ri, obalované kuřecí kousky na kari s rýží nebo nudlemi, 199 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; Lườn gà tẩm bột chiên sốt chua ngọt, křupavá smažená kuřecí prsa se sladkokyselou omáčkou a rýží nebo nudlemi, 189 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;4.&lt;/strong&gt; Bò Kungpao, hovězí Kung Pao s rýží nebo rýžovými nudlemi, 199 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;5.&lt;/strong&gt; Bún nem, tenké rýžové nudle, smažené jarní závitky s vepřovým masem, rybí omáčka a bylinky, 189 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;6.&lt;/strong&gt; Mỳ xào bò nướng Hàn Quốc, restované nudle s bulgogi hovězím masem, 209 Kč&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;7.&lt;/strong&gt; Vịt sốt dầu hào, pečená kachna, ústřicová omáčka s rýží nebo nudlemi, 239 Kč&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;1.&lt;/strong&gt; Thăn heo chiên xù - Sốt tiêu đen, obalovaná vepřová panenka s pepřovou omáčkou a rýží nebo rýžovými nudlemi, 199 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;2.&lt;/strong&gt; Bún bò Nam bộ, tenké rýžové nudle, restované hovězí maso, arašídy, zelenina a zálivka, 199 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;3.&lt;/strong&gt; Gà Kungpao, kuřecí kungpao s rýží nebo rýžovými nudlemi, 199 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;4.&lt;/strong&gt; Bò xào cay, restované hovězí maso s pikantní omáčkou a rýží nebo rýžovými nudlemi, 199 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;5.&lt;/strong&gt; Bulgogi Bò Korea, restované marinované hovězí maso, čerstvá zelenina, vajíčka a tradiční korejská pálivá pasta, 209 Kč&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;6.&lt;/strong&gt; Vịt Cà ri, pečená kachna, kari omáčka s rýží nebo rýžovými nudlemi, 239 Kč&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

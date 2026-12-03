@@ -5,13 +5,13 @@
     <link>https://hon-bob.github.io/rss-lunch/rss.xml</link>
     <description>Denní menu vybraných restaurací</description>
     <language>cs-CZ</language>
-    <lastBuildDate>Thu, 03 Dec 2026 08:16:52 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:27:49 +0100</lastBuildDate>
     <ttl>60</ttl>
     <item>
       <title>Slatina Bistro | Čtvrtek 3.12.2026</title>
       <link>https://www.slatinabistro.cz/</link>
       <guid isPermaLink="false">9538c893d5c5102fb804b4fb6022cfb3327696cc8c092ed8989d4996990a0c0d</guid>
-      <pubDate>Thu, 03 Dec 2026 08:16:52 +0100</pubDate>
+      <pubDate>Thu, 03 Dec 2026 10:27:49 +0100</pubDate>
       <description>&lt;h2&gt;🍽️ Slatina Bistro&lt;/h2&gt;
 &lt;p&gt;Čtvrtek 3.12.2026&lt;/p&gt;
 &lt;h3&gt;🍲 Polévky&lt;/h3&gt;
@@ -33,7 +33,7 @@
       <title>Táckárna | Čtvrtek 3.12.2026</title>
       <link>https://turanka.tackarna.cz/denni-menu/</link>
       <guid isPermaLink="false">e211627d341d05cc49fd6e2cc8668bd73f119d353381f4989122e6a0b81a4721</guid>
-      <pubDate>Thu, 03 Dec 2026 08:16:52 +0100</pubDate>
+      <pubDate>Thu, 03 Dec 2026 10:27:49 +0100</pubDate>
       <description>&lt;h2&gt;🍽️ Táckárna&lt;/h2&gt;
 &lt;p&gt;Čtvrtek 3.12.2026&lt;/p&gt;
 &lt;h3&gt;🍲 Polévky&lt;/h3&gt;
@@ -65,14 +65,14 @@
       <title>Jomsom | menu se nepodařilo načíst</title>
       <link>https://www.jomsom.cz/polednimenu/</link>
       <guid isPermaLink="false">jomsom-error-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 08:16:52 +0100</pubDate>
+      <pubDate>Thu, 03 Dec 2026 10:27:49 +0100</pubDate>
       <description>Menu se nepodařilo načíst: 404 Client Error: Not Found for url: https://jomsom.cz/polednimenu</description>
     </item>
     <item>
       <title>MOC BBQ House | Čtvrtek 3.12.2026</title>
       <link>https://mocbbqhouse.cz/obedove-menu/</link>
       <guid isPermaLink="false">c72d1bc10f4f62b6f0e5e0a1cf882920c5606a0c6d2204c29c6ae755183a5464</guid>
-      <pubDate>Thu, 03 Dec 2026 08:16:52 +0100</pubDate>
+      <pubDate>Thu, 03 Dec 2026 10:27:49 +0100</pubDate>
       <description>&lt;h2&gt;🍽️ MOC BBQ House&lt;/h2&gt;
 &lt;p&gt;Čtvrtek 3.12.2026&lt;/p&gt;
 &lt;h3&gt;🍲 Polévky&lt;/h3&gt;
